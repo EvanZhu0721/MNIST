@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1040" width="600" height="1040" role="img">
+<title>一个隐藏单元是怎样算出来的</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#53677d"/></marker></defs>
+<rect width="600" height="1040" fill="#f8fafc" rx="16"/>
+<g font-family="Segoe UI, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#182e48">
+<text x="47" y="45" font-size="24" font-weight="700" fill="#087966">02</text>
+<text x="313" y="45" font-size="26" font-weight="700" fill="#182e48">一个隐藏单元是怎样算出来的</text>
+<rect x="27" y="82" width="240" height="70" rx="11" fill="#ffffff" stroke="#34516e" stroke-width="1.6"/>
+<text x="147" y="113" font-size="21" font-weight="650" fill="#34516e">x[149]</text>
+<text x="147" y="139" font-size="18" font-weight="500" fill="#34516e">第 6 行，第 10 列</text>
+<rect x="333" y="82" width="240" height="70" rx="11" fill="#e8edff" stroke="#374ea0" stroke-width="1.6"/>
+<text x="453" y="113" font-size="21" font-weight="650" fill="#374ea0">W1[100][149]</text>
+<text x="453" y="139" font-size="18" font-weight="500" fill="#374ea0">0.030793</text>
+<path d="M147 152 V179 H262 V207" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<path d="M453 152 V179 H338 V207" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="172" y="209" width="256" height="70" rx="11" fill="#e4f5f1" stroke="#086959" stroke-width="1.6"/>
+<text x="300" y="240" font-size="21" font-weight="650" fill="#086959">相乘  ×</text>
+<text x="300" y="266" font-size="18" font-weight="500" fill="#086959">1 × 0.030793</text>
+<rect x="12" y="341" width="218" height="70" rx="11" fill="#ffffff" stroke="#34516e" stroke-width="1.6"/>
+<text x="121" y="372" font-size="21" font-weight="650" fill="#34516e">前 149 项 + b1</text>
+<text x="121" y="398" font-size="18" font-weight="500" fill="#34516e">当前累加值 0</text>
+<path d="M300 279 V339" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="268" y="341" width="280" height="70" rx="11" fill="#e4f5f1" stroke="#086959" stroke-width="1.6"/>
+<text x="408" y="372" font-size="21" font-weight="650" fill="#086959">相加  +</text>
+<text x="408" y="398" font-size="18" font-weight="500" fill="#086959">累加到 j = 149</text>
+<path d="M230 376 H267" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<path d="M408 411 V474" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="268" y="475" width="280" height="70" rx="11" fill="#e4f5f1" stroke="#086959" stroke-width="1.6"/>
+<text x="408" y="506" font-size="21" font-weight="650" fill="#086959">再加剩余 634 项</text>
+<text x="408" y="532" font-size="18" font-weight="500" fill="#086959">j = 150 … 783</text>
+<rect x="12" y="475" width="218" height="70" rx="11" fill="#e8edff" stroke="#374ea0" stroke-width="1.6"/>
+<text x="121" y="506" font-size="21" font-weight="650" fill="#374ea0">其余像素与权重</text>
+<text x="121" y="532" font-size="18" font-weight="500" fill="#374ea0">逐对相乘</text>
+<path d="M230 510 H267" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<path d="M408 545 V602" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="268" y="603" width="280" height="70" rx="11" fill="#ffffff" stroke="#34516e" stroke-width="1.6"/>
+<text x="408" y="634" font-size="21" font-weight="650" fill="#34516e">z[100]</text>
+<text x="408" y="660" font-size="18" font-weight="500" fill="#34516e">0.259130</text>
+<path d="M408 673 V737" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="268" y="738" width="280" height="70" rx="11" fill="#e4f5f1" stroke="#086959" stroke-width="1.6"/>
+<text x="408" y="769" font-size="21" font-weight="650" fill="#086959">ReLU</text>
+<text x="408" y="795" font-size="18" font-weight="500" fill="#086959">保留正值，其余置零</text>
+<path d="M408 808 V872" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="268" y="873" width="280" height="70" rx="11" fill="#e4f5f1" stroke="#086959" stroke-width="1.6"/>
+<text x="408" y="904" font-size="21" font-weight="650" fill="#086959">h[100]</text>
+<text x="408" y="930" font-size="18" font-weight="500" fill="#086959">0.259130</text>
+<text x="130" y="651" font-size="19" font-weight="500" fill="#182e48">同层另一单元</text>
+<rect x="25" y="738" width="210" height="70" rx="11" fill="#ffffff" stroke="#34516e" stroke-width="1.6"/>
+<text x="130" y="769" font-size="21" font-weight="650" fill="#34516e">z[0]</text>
+<text x="130" y="795" font-size="18" font-weight="500" fill="#34516e">−0.316253</text>
+<path d="M130 808 V872" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="25" y="873" width="210" height="70" rx="11" fill="#e4f5f1" stroke="#086959" stroke-width="1.6"/>
+<text x="130" y="904" font-size="21" font-weight="650" fill="#086959">ReLU → h[0]</text>
+<text x="130" y="930" font-size="18" font-weight="500" fill="#086959">0</text>
+<text x="300" y="1002" font-size="20" font-weight="500" fill="#182e48">每行 W1 各算一次，共得到 128 个 h。</text>
+</g></svg>

@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 968" width="600" height="968" role="img">
+<title>同一个激活值去了哪里</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#53677d"/></marker></defs>
+<rect width="600" height="968" fill="#f8fafc" rx="16"/>
+<g font-family="Segoe UI, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#182e48">
+<text x="47" y="45" font-size="24" font-weight="700" fill="#087966">03</text>
+<text x="313" y="45" font-size="26" font-weight="700" fill="#182e48">同一个激活值去了哪里</text>
+<rect x="170" y="76" width="260" height="70" rx="11" fill="#e4f5f1" stroke="#086959" stroke-width="1.6"/>
+<text x="300" y="107" font-size="21" font-weight="650" fill="#086959">h[100]</text>
+<text x="300" y="133" font-size="18" font-weight="500" fill="#086959">0.259130</text>
+<path d="M300 146 V177 H103 V212" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<path d="M300 146 V212" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<path d="M300 146 V177 H497 V212" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="13" y="214" width="180" height="70" rx="11" fill="#e8edff" stroke="#374ea0" stroke-width="1.6"/>
+<text x="103" y="245" font-size="21" font-weight="650" fill="#374ea0">× W2[0][100]</text>
+<text x="103" y="271" font-size="18" font-weight="500" fill="#374ea0">× 0.183654</text>
+<path d="M103 284 V334" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="13" y="335" width="180" height="70" rx="11" fill="#e4f5f1" stroke="#086959" stroke-width="1.6"/>
+<text x="103" y="366" font-size="21" font-weight="650" fill="#086959">一项乘积</text>
+<text x="103" y="392" font-size="18" font-weight="500" fill="#086959">0.047590</text>
+<path d="M103 405 V451" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="13" y="452" width="180" height="70" rx="11" fill="#ffffff" stroke="#34516e" stroke-width="1.6"/>
+<text x="103" y="483" font-size="21" font-weight="650" fill="#34516e">+ 其余 127 项</text>
+<text x="103" y="509" font-size="18" font-weight="500" fill="#34516e">+ b2[0]</text>
+<path d="M103 522 V575" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="13" y="576" width="180" height="70" rx="11" fill="#e4f5f1" stroke="#086959" stroke-width="1.6"/>
+<text x="103" y="607" font-size="21" font-weight="650" fill="#086959">s[0]</text>
+<text x="103" y="633" font-size="18" font-weight="500" fill="#086959">−0.333105</text>
+<rect x="210" y="214" width="180" height="70" rx="11" fill="#e8edff" stroke="#374ea0" stroke-width="1.6"/>
+<text x="300" y="245" font-size="21" font-weight="650" fill="#374ea0">× W2[1][100]</text>
+<text x="300" y="271" font-size="18" font-weight="500" fill="#374ea0">单独的权重</text>
+<path d="M300 284 V334" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="210" y="335" width="180" height="70" rx="11" fill="#e4f5f1" stroke="#086959" stroke-width="1.6"/>
+<text x="300" y="366" font-size="21" font-weight="650" fill="#086959">一项乘积</text>
+<text x="300" y="392" font-size="18" font-weight="500" fill="#086959">进入类别 1</text>
+<path d="M300 405 V451" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="210" y="452" width="180" height="70" rx="11" fill="#ffffff" stroke="#34516e" stroke-width="1.6"/>
+<text x="300" y="483" font-size="21" font-weight="650" fill="#34516e">+ 其余 127 项</text>
+<text x="300" y="509" font-size="18" font-weight="500" fill="#34516e">+ b2[1]</text>
+<path d="M300 522 V575" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="210" y="576" width="180" height="70" rx="11" fill="#e4f5f1" stroke="#086959" stroke-width="1.6"/>
+<text x="300" y="607" font-size="21" font-weight="650" fill="#086959">s[1]</text>
+<text x="300" y="633" font-size="18" font-weight="500" fill="#086959">0.402431</text>
+<rect x="407" y="214" width="180" height="70" rx="11" fill="#e8edff" stroke="#374ea0" stroke-width="1.6"/>
+<text x="497" y="245" font-size="21" font-weight="650" fill="#374ea0">× W2[9][100]</text>
+<text x="497" y="271" font-size="18" font-weight="500" fill="#374ea0">单独的权重</text>
+<path d="M497 284 V334" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="407" y="335" width="180" height="70" rx="11" fill="#e4f5f1" stroke="#086959" stroke-width="1.6"/>
+<text x="497" y="366" font-size="21" font-weight="650" fill="#086959">一项乘积</text>
+<text x="497" y="392" font-size="18" font-weight="500" fill="#086959">进入类别 9</text>
+<path d="M497 405 V451" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="407" y="452" width="180" height="70" rx="11" fill="#ffffff" stroke="#34516e" stroke-width="1.6"/>
+<text x="497" y="483" font-size="21" font-weight="650" fill="#34516e">+ 其余 127 项</text>
+<text x="497" y="509" font-size="18" font-weight="500" fill="#34516e">+ b2[9]</text>
+<path d="M497 522 V575" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="407" y="576" width="180" height="70" rx="11" fill="#e4f5f1" stroke="#086959" stroke-width="1.6"/>
+<text x="497" y="607" font-size="21" font-weight="650" fill="#086959">s[9]</text>
+<text x="497" y="633" font-size="18" font-weight="500" fill="#086959">0.226953</text>
+<path d="M103 646 V681 H234 V718" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<path d="M300 646 V718" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<path d="M497 646 V681 H366 V718" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="64" y="720" width="472" height="70" rx="11" fill="#e4f5f1" stroke="#086959" stroke-width="1.6"/>
+<text x="300" y="751" font-size="21" font-weight="650" fill="#086959">s = poss</text>
+<text x="300" y="777" font-size="18" font-weight="500" fill="#086959">[ s[0], s[1], … , s[9] ]</text>
+<path d="M300 790 V842" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="64" y="843" width="472" height="70" rx="11" fill="#ffffff" stroke="#34516e" stroke-width="1.6"/>
+<text x="300" y="874" font-size="21" font-weight="650" fill="#34516e">Softmax</text>
+<text x="300" y="900" font-size="18" font-weight="500" fill="#34516e">十个分数一起传入，见图 04</text>
+<text x="300" y="952" font-size="18" font-weight="500" fill="#182e48">图中省略类别 2 至 8，它们也使用 h[100]。</text>
+</g></svg>

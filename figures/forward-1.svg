@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1090" width="600" height="1090" role="img">
+<title>从一张图到十个概率</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#53677d"/></marker></defs>
+<rect width="600" height="1090" fill="#f8fafc" rx="16"/>
+<g font-family="Segoe UI, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#182e48">
+<text x="47" y="45" font-size="24" font-weight="700" fill="#087966">01</text>
+<text x="313" y="45" font-size="26" font-weight="700" fill="#182e48">从一张图到十个概率</text>
+<rect x="30" y="81" width="300" height="70" rx="11" fill="#ffffff" stroke="#34516e" stroke-width="1.6"/>
+<text x="180" y="112" font-size="21" font-weight="650" fill="#34516e">x  ·  vecIn</text>
+<text x="180" y="138" font-size="18" font-weight="500" fill="#34516e">28 × 28 → 784</text>
+<rect x="349" y="81" width="228" height="70" rx="11" fill="#e8edff" stroke="#374ea0" stroke-width="1.6"/>
+<text x="463" y="112" font-size="21" font-weight="650" fill="#374ea0">W1  ·  b1</text>
+<text x="463" y="138" font-size="18" font-weight="500" fill="#374ea0">128 × 784  ·  128</text>
+<path d="M180 151 V210" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<path d="M463 151 V246 H331" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="30" y="211" width="300" height="70" rx="11" fill="#e4f5f1" stroke="#086959" stroke-width="1.6"/>
+<text x="180" y="242" font-size="21" font-weight="650" fill="#086959">z = W1 x + b1</text>
+<text x="180" y="268" font-size="18" font-weight="500" fill="#086959">128 个加权和</text>
+<path d="M180 281 V340" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="30" y="341" width="300" height="70" rx="11" fill="#e4f5f1" stroke="#086959" stroke-width="1.6"/>
+<text x="180" y="372" font-size="21" font-weight="650" fill="#086959">h = ReLU(z)</text>
+<text x="180" y="398" font-size="18" font-weight="500" fill="#086959">hid  ·  128 个激活值</text>
+<rect x="349" y="341" width="228" height="70" rx="11" fill="#e8edff" stroke="#374ea0" stroke-width="1.6"/>
+<text x="463" y="372" font-size="21" font-weight="650" fill="#374ea0">W2  ·  b2</text>
+<text x="463" y="398" font-size="18" font-weight="500" fill="#374ea0">10 × 128  ·  10</text>
+<path d="M463 411 V506 H331" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<path d="M180 411 V470" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="30" y="471" width="300" height="70" rx="11" fill="#e4f5f1" stroke="#086959" stroke-width="1.6"/>
+<text x="180" y="502" font-size="21" font-weight="650" fill="#086959">s = W2 h + b2</text>
+<text x="180" y="528" font-size="18" font-weight="500" fill="#086959">poss  ·  10 个分数</text>
+<path d="M180 541 V600" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="30" y="601" width="300" height="70" rx="11" fill="#e4f5f1" stroke="#086959" stroke-width="1.6"/>
+<text x="180" y="632" font-size="21" font-weight="650" fill="#086959">q = softmax(s)</text>
+<text x="180" y="658" font-size="18" font-weight="500" fill="#086959">fwd 返回 10 个概率</text>
+<text x="457" y="280" font-size="19" font-weight="500" fill="#182e48">见图 02</text>
+<text x="457" y="540" font-size="19" font-weight="500" fill="#182e48">见图 03</text>
+<text x="457" y="649" font-size="19" font-weight="500" fill="#182e48">见图 04</text>
+<path d="M180 671 V701 H456 V755" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="335" y="756" width="242" height="70" rx="11" fill="#ffffff" stroke="#34516e" stroke-width="1.6"/>
+<text x="456" y="787" font-size="21" font-weight="650" fill="#34516e">max(enumerate(q))</text>
+<text x="456" y="813" font-size="18" font-weight="500" fill="#34516e">主程序的预测分支</text>
+<path d="M456 826 V886" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="335" y="887" width="242" height="70" rx="11" fill="#ffffff" stroke="#34516e" stroke-width="1.6"/>
+<text x="456" y="918" font-size="21" font-weight="650" fill="#34516e">pred  ·  conf</text>
+<text x="456" y="944" font-size="18" font-weight="500" fill="#34516e">1  ·  0.149228</text>
+<path d="M180 671 V755" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" stroke-dasharray="6 5"/>
+<rect x="41" y="756" width="278" height="70" rx="11" fill="#fff1dc" stroke="#8a4a09" stroke-width="1.6"/>
+<text x="180" y="787" font-size="21" font-weight="650" fill="#8a4a09">取出 q[y]</text>
+<text x="180" y="813" font-size="18" font-weight="500" fill="#8a4a09">0.071517</text>
+<rect x="41" y="887" width="278" height="70" rx="11" fill="#fff1dc" stroke="#8a4a09" stroke-width="1.6"/>
+<text x="180" y="918" font-size="21" font-weight="650" fill="#8a4a09">L = −ln q[y]</text>
+<text x="180" y="944" font-size="18" font-weight="500" fill="#8a4a09">2.637813</text>
+<path d="M180 826 V886" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" stroke-dasharray="6 5"/>
+<rect x="41" y="997" width="278" height="70" rx="11" fill="#fff1dc" stroke="#8a4a09" stroke-width="1.6"/>
+<text x="180" y="1028" font-size="21" font-weight="650" fill="#8a4a09">y = 0</text>
+<text x="180" y="1054" font-size="18" font-weight="500" fill="#8a4a09">训练样本的标签</text>
+<path d="M41 1032 H18 V791 H40" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" stroke-dasharray="6 5"/>
+<text x="452" y="1017" font-size="19" font-weight="500" fill="#182e48">实线  ·  已有代码</text>
+<text x="452" y="1050" font-size="19" font-weight="500" fill="#8a4a09">虚线  ·  训练时接入</text>
+</g></svg>

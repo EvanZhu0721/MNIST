@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 1040" width="600" height="1040" role="img">
+<title>Softmax 中共享的两个数</title>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0 L6 3 L0 6Z" fill="#53677d"/></marker></defs>
+<rect width="600" height="1040" fill="#f8fafc" rx="16"/>
+<g font-family="Segoe UI, Microsoft YaHei, sans-serif" text-anchor="middle" fill="#182e48">
+<text x="47" y="45" font-size="24" font-weight="700" fill="#087966">04</text>
+<text x="313" y="45" font-size="26" font-weight="700" fill="#182e48">Softmax 中共享的两个数</text>
+<rect x="121" y="75" width="358" height="70" rx="11" fill="#ffffff" stroke="#34516e" stroke-width="1.6"/>
+<text x="300" y="106" font-size="21" font-weight="650" fill="#34516e">s[0] … s[9]</text>
+<text x="300" y="132" font-size="18" font-weight="500" fill="#34516e">十个原始分数</text>
+<path d="M300 145 V170 H420 V204" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="268" y="206" width="304" height="70" rx="11" fill="#e8edff" stroke="#374ea0" stroke-width="1.6"/>
+<text x="420" y="237" font-size="21" font-weight="650" fill="#374ea0">m = max(s)</text>
+<text x="420" y="263" font-size="18" font-weight="500" fill="#374ea0">0.402431  ·  来自 s[1]</text>
+<path d="M300 145 V170 H130 V330" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<path d="M420 276 V300 H350 V330" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="30" y="332" width="420" height="70" rx="11" fill="#e4f5f1" stroke="#086959" stroke-width="1.6"/>
+<text x="240" y="363" font-size="21" font-weight="650" fill="#086959">u[k] = s[k] − m</text>
+<text x="240" y="389" font-size="18" font-weight="500" fill="#086959">u[0] = −0.735536</text>
+<path d="M240 402 V459" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="30" y="460" width="420" height="70" rx="11" fill="#e4f5f1" stroke="#086959" stroke-width="1.6"/>
+<text x="240" y="491" font-size="21" font-weight="650" fill="#086959">e[k] = exp(u[k])</text>
+<text x="240" y="517" font-size="18" font-weight="500" fill="#086959">e[0] = 0.479249  ·  e[1] = 1</text>
+<path d="M240 530 V558 H397 V598" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="223" y="600" width="348" height="70" rx="11" fill="#e8edff" stroke="#374ea0" stroke-width="1.6"/>
+<text x="397" y="631" font-size="21" font-weight="650" fill="#374ea0">S = sum(exps)</text>
+<text x="397" y="657" font-size="18" font-weight="500" fill="#374ea0">6.701139</text>
+<path d="M240 530 V558 H100 V725" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<path d="M397 670 V725" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="25" y="727" width="450" height="70" rx="11" fill="#e4f5f1" stroke="#086959" stroke-width="1.6"/>
+<text x="250" y="758" font-size="21" font-weight="650" fill="#086959">q[k] = e[k] / S</text>
+<text x="250" y="784" font-size="18" font-weight="500" fill="#086959">每个分子都除以同一个和</text>
+<path d="M250 797 V835 H105 V875" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="16" y="877" width="178" height="70" rx="11" fill="#e4f5f1" stroke="#086959" stroke-width="1.6"/>
+<text x="105" y="908" font-size="21" font-weight="650" fill="#086959">q[0]</text>
+<text x="105" y="934" font-size="18" font-weight="500" fill="#086959">0.071517</text>
+<path d="M250 797 V835 H300 V875" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="211" y="877" width="178" height="70" rx="11" fill="#e4f5f1" stroke="#086959" stroke-width="1.6"/>
+<text x="300" y="908" font-size="21" font-weight="650" fill="#086959">q[1]</text>
+<text x="300" y="934" font-size="18" font-weight="500" fill="#086959">0.149228</text>
+<path d="M250 797 V835 H495 V875" stroke="#53677d" stroke-width="2.2" fill="none" marker-end="url(#a)" />
+<rect x="406" y="877" width="178" height="70" rx="11" fill="#e4f5f1" stroke="#086959" stroke-width="1.6"/>
+<text x="495" y="908" font-size="21" font-weight="650" fill="#086959">q[9]</text>
+<text x="495" y="934" font-size="18" font-weight="500" fill="#086959">0.125211</text>
+<text x="300" y="997" font-size="18" font-weight="500" fill="#182e48">这里用 k 代表 0 至 9，图中只列出三个输出。</text>
+</g></svg>
